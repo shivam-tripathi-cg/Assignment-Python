@@ -156,3 +156,83 @@ b = 12
 a, b = b, a
 print(a)
 print(b)
+
+#  Assignment Questions
+
+#q1
+t1 = (4, 7, 9)
+print(t1)
+
+#q2
+colors = ("red", "blue", "green", "yellow")
+print(colors[0])
+print(colors[-1])
+
+#q3
+nums3 = (12, 5, 8, 20, 3)
+print(len(nums3))
+
+#q4
+fruits = ("apple", "mango", "pear")
+fruit_to_check = "mango"
+print(fruit_to_check in fruits)
+
+#q5
+nums5 = (2, 4, 6, 8, 10, 12)
+print(nums5[1:4])
+
+#q6
+t6_a = (1, 3, 5)
+t6_b = (2, 4)
+print(t6_a + t6_b)
+
+#q7
+t7 = ("ha", "ho")
+repeat_count = 3
+print(t7 * repeat_count)
+
+#q8
+nums8 = (5, 2, 5, 7, 5, 9)
+target = 5
+print(nums8.count(target))
+
+#q9
+nums9 = (14, 3, 9, 6)
+print(min(nums9))
+print(max(nums9))
+print(sum(nums9))
+
+#q10
+person = ("Mina", 21, "Pune")
+name, age, city = person
+print(name)
+print(age)
+print(city)
+
+#q11
+nums11 = (3, 6, 9, 12, 15)
+print(nums11[::-1])
+
+#q12
+nums12 = (10, 20, 30, 40, 50)
+first, *middle, last = nums12
+print(first)
+print(middle)
+print(last)
+
+#q13
+nums13 = (8, 4, 6, 4, 2)
+val_to_find = 4
+print(nums13.index(val_to_find))
+
+#q14
+nums14 = (5, 10, 15, 20)
+new_nums14 = nums14 + (25,)
+print(new_nums14)
+
+#q15
+a = 7
+b = 12
+a, b = b, a
+print(a)
+print(b)
